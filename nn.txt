@@ -1,0 +1,3 @@
+NN bu neyron tarmoq. U insonni miyasiga taqlid qiladi. Unda 3ta layer bor: input, hidden, output. Input layerda ma'lumotlar kiradi, ma'lumotlar linear ko'rinishda bo'ladi.
+Hidden layerda kirgan ma'lumotlarni o'rganadi va weightlar hisoblanadi. Undan keyinaktivatsiya funksiyasi ham bor, u non-linear bo'lmagan holatda o'rganadi.
+Va oxirida output layerda natija chiqadi.
